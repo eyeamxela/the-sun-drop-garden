@@ -5,6 +5,7 @@ import { useEffect, useRef, useState } from "react";
 import { TourMap, type TourMapRef } from "@/components/tour-map";
 import { getCategoryColor } from "@/lib/tour-map-style";
 import type { Attraction, TourDate } from "@/lib/types";
+import { VIEW_ONLY } from "@/lib/view-only";
 
 interface TourContentProps {
   dates: TourDate[];
@@ -140,6 +141,7 @@ export function TourContent({ dates, attractions }: TourContentProps) {
                     <div className="min-w-0 flex-1">
                       <span className="mb-0.5 block font-sans text-foreground text-xs uppercase tracking-widest">
                         {new Date(d.date).toLocaleDateString("en-US", {
+                          timeZone: "UTC",
                           month: "long",
                           day: "numeric",
                         })}
@@ -157,15 +159,17 @@ export function TourContent({ dates, attractions }: TourContentProps) {
                       </p>
                     </div>
                     <div className="flex flex-col items-end gap-1">
-                      <a
-                        className="flex-shrink-0 rounded-full bg-primary px-2.5 py-1 font-bold text-[10px] text-primary-foreground uppercase tracking-wider opacity-100 transition-opacity"
-                        href={d.ticketLink}
-                        onClick={(e) => e.stopPropagation()}
-                        rel="noopener noreferrer"
-                        target="_blank"
-                      >
-                        Obtain Tickets
-                      </a>
+                      {!VIEW_ONLY && (
+                        <a
+                          className="flex-shrink-0 rounded-full bg-primary px-2.5 py-1 font-bold text-[10px] text-primary-foreground uppercase tracking-wider opacity-100 transition-opacity"
+                          href={d.ticketLink}
+                          onClick={(e) => e.stopPropagation()}
+                          rel="noopener noreferrer"
+                          target="_blank"
+                        >
+                          Obtain Tickets
+                        </a>
+                      )}
                     </div>
                   </div>
                   {d.description && (

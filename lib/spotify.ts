@@ -34,6 +34,9 @@ async function getAccessToken(): Promise<string> {
 export async function getSpotifyArtist(
   artistId = DEFAULT_ARTIST_ID
 ): Promise<SpotifyArtist | null> {
+  if (!(process.env.SPOTIFY_CLIENT_ID && process.env.SPOTIFY_CLIENT_SECRET)) {
+    return null;
+  }
   try {
     const token = await getAccessToken();
 
@@ -69,6 +72,9 @@ export async function getSpotifyArtist(
 export async function getSpotifyAlbums(
   artistId = DEFAULT_ARTIST_ID
 ): Promise<SpotifyAlbum[]> {
+  if (!(process.env.SPOTIFY_CLIENT_ID && process.env.SPOTIFY_CLIENT_SECRET)) {
+    return [];
+  }
   try {
     const token = await getAccessToken();
 

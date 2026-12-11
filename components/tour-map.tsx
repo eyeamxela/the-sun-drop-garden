@@ -23,6 +23,7 @@ import {
 import { useTourMap } from "@/hooks/use-tour-map";
 import { getCategoryColor } from "@/lib/tour-map-style";
 import type { Attraction, TourDate } from "@/lib/types";
+import { VIEW_ONLY } from "@/lib/view-only";
 
 function PopupCommunityInfo({
   cityAttractions,
@@ -124,20 +125,22 @@ function FullscreenCommunityHeader({
                       <p className="truncate font-sans text-foreground/60 text-xs">
                         {new Date(selectedCity.date).toLocaleDateString(
                           "en-US",
-                          { month: "long", day: "numeric" }
+                          { timeZone: "UTC", month: "long", day: "numeric" }
                         )}
                         {selectedCity.time ? ` · ${selectedCity.time}` : ""}
                       </p>
                     </div>
-                    <a
-                      className="flex-shrink-0 rounded-full bg-primary px-2 py-0.5 font-bold text-[9px] text-primary-foreground uppercase tracking-wider"
-                      href={selectedCity.ticketLink}
-                      onClick={(e) => e.stopPropagation()}
-                      rel="noopener noreferrer"
-                      target="_blank"
-                    >
-                      Tickets
-                    </a>
+                    {!VIEW_ONLY && (
+                      <a
+                        className="flex-shrink-0 rounded-full bg-primary px-2 py-0.5 font-bold text-[9px] text-primary-foreground uppercase tracking-wider"
+                        href={selectedCity.ticketLink}
+                        onClick={(e) => e.stopPropagation()}
+                        rel="noopener noreferrer"
+                        target="_blank"
+                      >
+                        Tickets
+                      </a>
+                    )}
                   </button>
                   <div className="border-primary/10 border-b px-2 pt-1.5 pb-1.5">
                     <div className="scrollbar-hide flex gap-1.5 overflow-x-auto">
@@ -379,6 +382,7 @@ export const TourMap = forwardRef<TourMapRef, TourMapProps>(
                     <div className="min-w-0 flex-1 overflow-hidden">
                       <span className="mb-0.5 block font-sans text-foreground text-xs uppercase tracking-widest">
                         {new Date(d.date).toLocaleDateString("en-US", {
+                          timeZone: "UTC",
                           month: "long",
                           day: "numeric",
                         })}
@@ -395,15 +399,17 @@ export const TourMap = forwardRef<TourMapRef, TourMapProps>(
                         {d.venue}
                       </p>
                     </div>
-                    <a
-                      className="flex-shrink-0 rounded-full bg-primary px-2.5 py-1 font-bold text-[10px] text-primary-foreground uppercase tracking-wider"
-                      href={d.ticketLink}
-                      onClick={(e) => e.stopPropagation()}
-                      rel="noopener noreferrer"
-                      target="_blank"
-                    >
-                      Obtain Tickets
-                    </a>
+                    {!VIEW_ONLY && (
+                      <a
+                        className="flex-shrink-0 rounded-full bg-primary px-2.5 py-1 font-bold text-[10px] text-primary-foreground uppercase tracking-wider"
+                        href={d.ticketLink}
+                        onClick={(e) => e.stopPropagation()}
+                        rel="noopener noreferrer"
+                        target="_blank"
+                      >
+                        Obtain Tickets
+                      </a>
+                    )}
                   </div>
                   {d.description && (
                     <p className="truncate border-primary/20 border-l pl-2 font-serif text-[10px] text-foreground/40 italic">
@@ -466,7 +472,9 @@ export const TourMap = forwardRef<TourMapRef, TourMapProps>(
                 <div className="flex flex-col gap-1">
                   <span className="flex items-center gap-1 font-mono text-foreground/70 text-xs">
                     <Calendar size={10} />
-                    {new Date(selectedCity.date).toLocaleDateString()}
+                    {new Date(selectedCity.date).toLocaleDateString("en-US", {
+                      timeZone: "UTC",
+                    })}
                   </span>
                   {selectedCity.time && (
                     <span className="font-mono text-foreground/60 text-xs">
@@ -474,14 +482,16 @@ export const TourMap = forwardRef<TourMapRef, TourMapProps>(
                     </span>
                   )}
                 </div>
-                <a
-                  className="flex-shrink-0 rounded-full bg-primary px-2.5 py-1 font-bold text-[10px] text-primary-foreground uppercase tracking-wider opacity-100 transition-opacity"
-                  href={selectedCity.ticketLink}
-                  rel="noopener noreferrer"
-                  target="_blank"
-                >
-                  Obtain Tickets
-                </a>
+                {!VIEW_ONLY && (
+                  <a
+                    className="flex-shrink-0 rounded-full bg-primary px-2.5 py-1 font-bold text-[10px] text-primary-foreground uppercase tracking-wider opacity-100 transition-opacity"
+                    href={selectedCity.ticketLink}
+                    rel="noopener noreferrer"
+                    target="_blank"
+                  >
+                    Obtain Tickets
+                  </a>
+                )}
               </div>
               {cityAttractions.length > 0 && (
                 <PopupCommunityInfo

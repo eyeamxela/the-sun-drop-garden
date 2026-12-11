@@ -8,12 +8,22 @@ import { Button } from "@/components/ui/button";
 import { Field, FieldGroup } from "@/components/ui/field";
 import { Input } from "@/components/ui/input";
 import { useToast } from "@/components/ui/toast";
+import { ViewOnlyNotice } from "@/components/view-only-notice";
 import { api } from "@/convex/_generated/api";
+import { VIEW_ONLY } from "@/lib/view-only";
 import { verifyAdminPassword } from "./actions";
 
 const ADMIN_AUTH_KEY = "adminAuthenticated";
 
 export default function AdminPage() {
+  return VIEW_ONLY ? (
+    <ViewOnlyNotice title="View-only archive" />
+  ) : (
+    <ConnectedAdminPage />
+  );
+}
+
+function ConnectedAdminPage() {
   const [isUnlocked, setIsUnlocked] = useState(false);
   const [password, setPassword] = useState("");
   const { addToast } = useToast();

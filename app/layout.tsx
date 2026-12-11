@@ -5,6 +5,7 @@ import {
   Nunito_Sans,
   Playfair_Display,
 } from "next/font/google";
+import { VIEW_ONLY } from "@/lib/view-only";
 import "./globals.css";
 import { ConvexClientProvider } from "@/components/convex-client-provider";
 import { Footer } from "@/components/footer";
@@ -32,6 +33,12 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(
+    process.env.VERCEL_PROJECT_PRODUCTION_URL
+      ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+      : "http://localhost:3006"
+  ),
+  ...(VIEW_ONLY ? { robots: { index: false, follow: false } } : {}),
   title: "The Sundrop Garden",
   description:
     "An immersive artist website featuring tour dates, music, and visual galleries.",

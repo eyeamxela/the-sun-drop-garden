@@ -1,6 +1,4 @@
-import { fetchQuery } from "convex/nextjs";
-import { api } from "@/convex/_generated/api";
-import type { Attraction, AttractionCategory } from "@/lib/types";
+import { getTourData } from "@/lib/tour-data";
 import { EmbedMapContent } from "./embed-map-content";
 
 export const metadata = {
@@ -17,17 +15,7 @@ export default async function EmbedMapPage({
   const params = await searchParams;
   const cityParam = typeof params.city === "string" ? params.city : undefined;
 
-  const [dates, rawAttractions] = await Promise.all([
-    fetchQuery(api.tourDates.list),
-    fetchQuery(api.attractions.list),
-  ]);
-
-  const attractions: Attraction[] = rawAttractions.map(
-    (attr: Omit<Attraction, "category"> & { category: string }) => ({
-      ...attr,
-      category: attr.category as AttractionCategory,
-    })
-  );
+  const { dates, attractions } = await getTourData();
 
   return (
     <EmbedMapContent

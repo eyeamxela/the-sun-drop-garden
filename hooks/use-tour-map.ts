@@ -325,7 +325,7 @@ export function useTourMap({
       style: tourMapStyle,
       center: initialCenter,
       zoom: 1.2,
-      attributionControl: false,
+      attributionControl: { compact: true },
       doubleClickZoom: false,
     });
 

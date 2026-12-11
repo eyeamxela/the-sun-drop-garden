@@ -1,7 +1,9 @@
 import { fetchQuery } from "convex/nextjs";
 import { Navigation } from "@/components/navigation";
+import { ViewOnlyNotice } from "@/components/view-only-notice";
 import { api } from "@/convex/_generated/api";
 import type { Id } from "@/convex/_generated/dataModel";
+import { VIEW_ONLY } from "@/lib/view-only";
 import { ThreadContent } from "./thread-content";
 
 interface Post {
@@ -27,6 +29,9 @@ interface Post {
 }
 
 export default async function ThreadPage() {
+  if (VIEW_ONLY) {
+    return <ViewOnlyNotice title="Thread" />;
+  }
   let posts: Post[] = [];
   try {
     const fetchedPosts = await fetchQuery(api.posts.list);

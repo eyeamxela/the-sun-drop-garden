@@ -8,12 +8,23 @@ import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { useToast } from "@/components/ui/toast";
 import { api } from "@/convex/_generated/api";
+import { VIEW_ONLY } from "@/lib/view-only";
 
 interface WebsiteInquiryFormProps {
   onSuccess: () => void;
 }
 
-export function WebsiteInquiryForm({ onSuccess }: WebsiteInquiryFormProps) {
+export function WebsiteInquiryForm(props: WebsiteInquiryFormProps) {
+  return VIEW_ONLY ? (
+    <p className="text-white/70">
+      Inquiries are unavailable in this view-only archive.
+    </p>
+  ) : (
+    <ConnectedWebsiteInquiryForm {...props} />
+  );
+}
+
+function ConnectedWebsiteInquiryForm({ onSuccess }: WebsiteInquiryFormProps) {
   const [formData, setFormData] = useState({
     name: "",
     email: "",

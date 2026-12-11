@@ -1,0 +1,700 @@
+{
+  "sourceCommit": "9b9fc6e7edb448ce28a3a1758732f2c95c452d23",
+  "sourceFiles": ["scripts/add-tour-dates.ts", "scripts/add-attractions.ts"],
+  "coordinateSource": "OpenStreetMap contributors via Nominatim; ODbL https://www.openstreetmap.org/copyright",
+  "dates": [
+    {
+      "_id": "archive-tour-1",
+      "city": "Montreal, QC",
+      "venue": "Théâtre Fairmount",
+      "address": "5240 Av du Parc, Montréal, QC H2V 4G7, Canada",
+      "date": "2026-02-19",
+      "time": "7:30 PM",
+      "ticketLink": "https://www.universe.com/events/théâtre-fairmount-tickets",
+      "lat": 45.5204765,
+      "lng": -73.5985094,
+      "coordinatePrecision": "venue"
+    },
+    {
+      "_id": "archive-tour-2",
+      "city": "Toronto, ON",
+      "venue": "The Garrison",
+      "address": "1197 Dundas Street West, Toronto, ON M6J 1X3, Canada",
+      "date": "2026-02-20",
+      "time": "7:00 PM",
+      "ticketLink": "https://www.ticketmaster.ca/",
+      "lat": 43.6492381,
+      "lng": -79.4223678,
+      "coordinatePrecision": "venue"
+    },
+    {
+      "_id": "archive-tour-3",
+      "city": "New York, NY",
+      "venue": "Sony Hall",
+      "address": "235 W 46th St, New York, NY 10036",
+      "date": "2026-02-21",
+      "time": "6:30 PM",
+      "ticketLink": "https://www.ticketweb.com/",
+      "lat": 40.7596487,
+      "lng": -73.9870077,
+      "coordinatePrecision": "venue"
+    },
+    {
+      "_id": "archive-tour-4",
+      "city": "Chicago, IL",
+      "venue": "Sleeping Village",
+      "address": "3734 W Belmont Ave, Chicago, IL 60618",
+      "date": "2026-02-22",
+      "time": "7:00 PM",
+      "ticketLink": "https://dice.fm/",
+      "lat": 41.9392866,
+      "lng": -87.7212467,
+      "coordinatePrecision": "venue"
+    },
+    {
+      "_id": "archive-tour-5",
+      "city": "Miami, FL",
+      "venue": "ZeyZey Miami",
+      "address": "353 Northeast 61st Street, Miami, FL 33137",
+      "date": "2026-02-24",
+      "time": "7:00 PM",
+      "ticketLink": "https://shotgun.live/",
+      "lat": 25.8328078,
+      "lng": -80.189092,
+      "coordinatePrecision": "venue"
+    },
+    {
+      "_id": "archive-tour-6",
+      "city": "San Francisco, CA",
+      "venue": "The Independent",
+      "address": "628 Divisadero St, San Francisco, CA 94117",
+      "date": "2026-02-26",
+      "time": "7:30 PM",
+      "ticketLink": "https://www.ticketweb.com/",
+      "lat": 37.7755281,
+      "lng": -122.437641,
+      "coordinatePrecision": "venue"
+    },
+    {
+      "_id": "archive-tour-7",
+      "city": "Los Angeles, CA",
+      "venue": "Pacific Electric",
+      "address": "1729 Naud Street, Los Angeles, CA 90012",
+      "date": "2026-02-28",
+      "time": "8:00 PM",
+      "ticketLink": "https://www.ticketmaster.com/",
+      "lat": 34.0689631,
+      "lng": -118.2261576,
+      "coordinatePrecision": "venue"
+    }
+  ],
+  "attractions": [
+    {
+      "_id": "archive-place-1",
+      "name": "Parc du Mont-Royal",
+      "city": "Montreal, QC",
+      "category": "environmental",
+      "lat": 45.5053967,
+      "lng": -73.5886405,
+      "address": "Parc du Mont-Royal, Ville-Marie, Montréal, Agglomération de Montréal, Montréal (région administrative), Québec, H3H 1X2, Canada"
+    },
+    {
+      "_id": "archive-place-2",
+      "name": "Jardin Botanique de Montréal",
+      "city": "Montreal, QC",
+      "category": "environmental",
+      "lat": 45.5595419,
+      "lng": -73.5612435,
+      "address": "Jardin botanique de Montréal, 4101, Rosemont–La Petite-Patrie, Montréal, Agglomération de Montréal, Montréal (région administrative), Québec, H1X 2B2, Canada"
+    },
+    {
+      "_id": "archive-place-3",
+      "name": "Santropol Roulant",
+      "city": "Montreal, QC",
+      "category": "environmental",
+      "lat": 45.5165986,
+      "lng": -73.5753827,
+      "address": "Santropol Roulant, 111, Avenue Coloniale, Petit Portugal, Le Plateau-Mont-Royal, Montréal, Agglomération de Montréal, Montréal (région administrative), Québec, H2W 1K8, Canada"
+    },
+    {
+      "_id": "archive-place-4",
+      "name": "Aux Vivres",
+      "city": "Montreal, QC",
+      "category": "vendors",
+      "lat": 45.521233,
+      "lng": -73.58839,
+      "address": "Aux Vivres, 4631, Boulevard Saint-Laurent, Le Plateau-Mont-Royal, Montréal, Agglomération de Montréal, Montréal (région administrative), Québec, H2T 1R2, Canada"
+    },
+    {
+      "_id": "archive-place-6",
+      "name": "Bulk Barn",
+      "city": "Montreal, QC",
+      "category": "vendors",
+      "lat": 45.5948958,
+      "lng": -73.5355013,
+      "address": "Bulk Barn, 7760, Rue Sherbrooke Est, Mercier, Mercier–Hochelaga-Maisonneuve, Montréal, Agglomération de Montréal, Montréal (région administrative), Québec, H1L 1A5, Canada"
+    },
+    {
+      "_id": "archive-place-7",
+      "name": "Maison de la culture",
+      "city": "Montreal, QC",
+      "category": "venues",
+      "lat": 45.4535201,
+      "lng": -73.5651047,
+      "address": "Quai 5160 - Maison de la culture de Verdun, 5160, Boulevard LaSalle, Verdun, Montréal, Agglomération de Montréal, Montréal (région administrative), Québec, H4H 1N8, Canada"
+    },
+    {
+      "_id": "archive-place-8",
+      "name": "McGill University",
+      "city": "Montreal, QC",
+      "category": "venues",
+      "lat": 45.4318428,
+      "lng": -73.9452864,
+      "address": "Université McGill, 21111, Rue Lakeshore, Sainte-Anne-de-Bellevue, Agglomération de Montréal, Montréal (région administrative), Québec, H9X 3V9, Canada"
+    },
+    {
+      "_id": "archive-place-9",
+      "name": "Canal de Lachine",
+      "city": "Montreal, QC",
+      "category": "wellness",
+      "lat": 45.4607603,
+      "lng": -73.6043939,
+      "address": "Canal-de-Lachine, Montréal, Agglomération de Montréal, Montréal (région administrative), Québec, Canada"
+    },
+    {
+      "_id": "archive-place-10",
+      "name": "Auberge Alternative",
+      "city": "Montreal, QC",
+      "category": "accommodation",
+      "lat": 45.5009935,
+      "lng": -73.5559777,
+      "address": "Auberge Alternative du Vieux-Montréal, 358, Rue Saint-Pierre, H2Y, Ville-Marie, Montréal, Agglomération de Montréal, Montréal (région administrative), Québec, H2Y 2A7, Canada"
+    },
+    {
+      "_id": "archive-place-11",
+      "name": "Hotel Zero1",
+      "city": "Montreal, QC",
+      "category": "accommodation",
+      "lat": 45.5092128,
+      "lng": -73.5616688,
+      "address": "Zéro1, 1, Boulevard René-Lévesque Est, Quartier Chinois, Ville-Marie, Montréal, Agglomération de Montréal, Montréal (région administrative), Québec, H2Z 1J5, Canada"
+    },
+    {
+      "_id": "archive-place-13",
+      "name": "High Park",
+      "city": "Toronto, ON",
+      "category": "environmental",
+      "lat": 43.6462813,
+      "lng": -79.4637945,
+      "address": "High Park, 1873, High Park-Swansea, Parkdale—High Park, Toronto, Ontario, Canada"
+    },
+    {
+      "_id": "archive-place-14",
+      "name": "Fresh Restaurants",
+      "city": "Toronto, ON",
+      "category": "vendors",
+      "lat": 43.707216,
+      "lng": -79.3951973,
+      "address": "Fresh, 101, Eglinton Avenue East, South Eglinton-Davisville, Toronto—St. Paul's, Toronto, Ontario, M4P 1E2, Canada"
+    },
+    {
+      "_id": "archive-place-15",
+      "name": "Ethiopian House",
+      "city": "Toronto, ON",
+      "category": "vendors",
+      "lat": 43.666698,
+      "lng": -79.3857689,
+      "address": "Ethiopian House Restaurant, 4, Irwin Avenue, Bay-Cloverhill, Downtown, Toronto Centre, Toronto, Ontario, M4Y 1K9, Canada"
+    },
+    {
+      "_id": "archive-place-16",
+      "name": "The Big Carrot",
+      "city": "Toronto, ON",
+      "category": "vendors",
+      "lat": 43.6788016,
+      "lng": -79.2976521,
+      "address": "The Big Carrot, 125, Southwood Drive, The Beaches, East End-Danforth, Beaches—East York, Toronto, Ontario, M4E 0B8, Canada"
+    },
+    {
+      "_id": "archive-place-17",
+      "name": "Art Gallery of Ontario",
+      "city": "Toronto, ON",
+      "category": "venues",
+      "lat": 43.6536128,
+      "lng": -79.39278,
+      "address": "Art Gallery of Ontario, 317, Dundas Street West, Discovery District, Downtown, Kensington-Chinatown, Spadina—Fort York, Toronto, Ontario, M5T 1G4, Canada"
+    },
+    {
+      "_id": "archive-place-18",
+      "name": "University of Toronto",
+      "city": "Toronto, ON",
+      "category": "venues",
+      "lat": 43.6626198,
+      "lng": -79.4016238,
+      "address": "University, University—Rosedale, Toronto, Ontario, Canada"
+    },
+    {
+      "_id": "archive-place-21",
+      "name": "The Anndore House",
+      "city": "Toronto, ON",
+      "category": "accommodation",
+      "lat": 43.6685075,
+      "lng": -79.3853228,
+      "address": "Comfort Hotel, 15, Charles Street East, Church-Wellesley, Downtown, Toronto Centre, Toronto, Ontario, M4Y 1S9, Canada"
+    },
+    {
+      "_id": "archive-place-23",
+      "name": "Brooklyn Grange",
+      "city": "New York, NY",
+      "category": "environmental",
+      "lat": 40.6592416,
+      "lng": -74.0042111,
+      "address": "Brooklyn Grange, Sunset Park, Brooklyn, Kings County, New York, United States"
+    },
+    {
+      "_id": "archive-place-24",
+      "name": "Queens Botanical Garden",
+      "city": "New York, NY",
+      "category": "environmental",
+      "lat": 40.7499385,
+      "lng": -73.8300592,
+      "address": "Queens Botanical Garden, Queens, Queens County, New York, United States"
+    },
+    {
+      "_id": "archive-place-25",
+      "name": "Dirt Candy",
+      "city": "New York, NY",
+      "category": "vendors",
+      "lat": 40.7178785,
+      "lng": -73.9907886,
+      "address": "Dirt Candy, 86, Allen Street, Lower East Side, Manhattan Community Board 3, Manhattan, New York County, New York, 10002, United States"
+    },
+    {
+      "_id": "archive-place-26",
+      "name": "Bunna Cafe",
+      "city": "New York, NY",
+      "category": "vendors",
+      "lat": 40.7048893,
+      "lng": -73.9278626,
+      "address": "Bunna Cafe, 1084, Flushing Avenue, Bushwick, Brooklyn, Kings County, New York, 11237, United States"
+    },
+    {
+      "_id": "archive-place-27",
+      "name": "Kalustyan's",
+      "city": "New York, NY",
+      "category": "vendors",
+      "lat": 40.7428294,
+      "lng": -73.9821376,
+      "address": "Kalustyan's, 123, Lexington Avenue, Kips Bay, Manhattan Community Board 6, Manhattan, New York County, New York, 10016, United States"
+    },
+    {
+      "_id": "archive-place-28",
+      "name": "Brooklyn Public Library",
+      "city": "New York, NY",
+      "category": "venues",
+      "lat": 40.695797,
+      "lng": -73.9913091,
+      "address": "Brooklyn Public Library, 286, Cadman Plaza West, Brooklyn, Kings County, New York, 11201, United States"
+    },
+    {
+      "_id": "archive-place-29",
+      "name": "The Shed",
+      "city": "New York, NY",
+      "category": "venues",
+      "lat": 40.7532813,
+      "lng": -74.0026711,
+      "address": "The Shed, 545, West 30th Street, Chelsea District, Manhattan Community Board 4, Manhattan, New York County, New York, 10001, United States"
+    },
+    {
+      "_id": "archive-place-30",
+      "name": "Hudson River Greenway",
+      "city": "New York, NY",
+      "category": "wellness",
+      "lat": 40.7862942,
+      "lng": -73.9843084,
+      "address": "Hudson River Greenway, Upper West Side, Manhattan Community Board 7, Manhattan, New York County, New York, 10024, United States"
+    },
+    {
+      "_id": "archive-place-31",
+      "name": "The Local NY",
+      "city": "New York, NY",
+      "category": "accommodation",
+      "lat": 40.7496206,
+      "lng": -73.9479154,
+      "address": "The Local NY, 44th Avenue, Court Square, Long Island City, Queens, Queens County, New York, 11101, United States"
+    },
+    {
+      "_id": "archive-place-32",
+      "name": "1 Hotel Brooklyn Bridge",
+      "city": "New York, NY",
+      "category": "accommodation",
+      "lat": 40.7022571,
+      "lng": -73.9955509,
+      "address": "1 Hotel Brooklyn Bridge, 60, Furman Street, Dumbo, Brooklyn, Kings County, New York, 11201, United States"
+    },
+    {
+      "_id": "archive-place-34",
+      "name": "Humboldt Park",
+      "city": "Chicago, IL",
+      "category": "environmental",
+      "lat": 41.9027884,
+      "lng": -87.7209107,
+      "address": "Humboldt Park, Chicago, West Chicago Township, Cook County, Illinois, United States"
+    },
+    {
+      "_id": "archive-place-35",
+      "name": "Handlebar",
+      "city": "Chicago, IL",
+      "category": "vendors",
+      "lat": 41.910214,
+      "lng": -87.6853111,
+      "address": "Handlebar, 2311, West North Avenue, Wicker Park, West Town, Chicago, West Chicago Township, Cook County, Illinois, 60647, United States"
+    },
+    {
+      "_id": "archive-place-36",
+      "name": "Ethiopian Diamond",
+      "city": "Chicago, IL",
+      "category": "vendors",
+      "lat": 41.9929869,
+      "lng": -87.6606229,
+      "address": "Ethiopian Diamond, 6100-6122, North Broadway, Edgewater Glen, Edgewater, Chicago, Lake View Township, Cook County, Illinois, 60660, United States"
+    },
+    {
+      "_id": "archive-place-37",
+      "name": "Uncommon Ground",
+      "city": "Chicago, IL",
+      "category": "vendors",
+      "lat": 41.9511963,
+      "lng": -87.659943,
+      "address": "Uncommon Ground, 3800, North Clark Street, Southport Corridor, Lake View, Chicago, Lake View Township, Cook County, Illinois, 60613, United States"
+    },
+    {
+      "_id": "archive-place-38",
+      "name": "Chicago Cultural Center",
+      "city": "Chicago, IL",
+      "category": "venues",
+      "lat": 41.8838628,
+      "lng": -87.6248023,
+      "address": "Chicago Cultural Center, 78, East Washington Street, Jewelers Row, Loop, Chicago, South Chicago Township, Cook County, Illinois, 60602, United States"
+    },
+    {
+      "_id": "archive-place-39",
+      "name": "University of Chicago",
+      "city": "Chicago, IL",
+      "category": "venues",
+      "lat": 41.7875398,
+      "lng": -87.5903888,
+      "address": "University of Chicago, East Midway Plaisance, Hyde Park, Chicago, Hyde Park Township, Cook County, Illinois, 60637, United States"
+    },
+    {
+      "_id": "archive-place-40",
+      "name": "Lakefront Trail",
+      "city": "Chicago, IL",
+      "category": "wellness",
+      "lat": 41.7753257,
+      "lng": -87.5694698,
+      "address": "Lakefront Trail, Woodlawn, Chicago, Hyde Park Township, Cook County, Illinois, 60649, United States"
+    },
+    {
+      "_id": "archive-place-41",
+      "name": "HI Chicago Hostel",
+      "city": "Chicago, IL",
+      "category": "accommodation",
+      "lat": 41.8759043,
+      "lng": -87.6265358,
+      "address": "HI Chicago, 24, East Ida B. Wells Drive, Printer's Row, Loop, Chicago, South Chicago Township, Cook County, Illinois, 60605, United States"
+    },
+    {
+      "_id": "archive-place-42",
+      "name": "Hotel Zachary",
+      "city": "Chicago, IL",
+      "category": "accommodation",
+      "lat": 41.9477152,
+      "lng": -87.6572963,
+      "address": "Hotel Zachary, 3630, North Clark Street, Wrigleyville, Lake View, Chicago, Lake View Township, Cook County, Illinois, 60613, United States"
+    },
+    {
+      "_id": "archive-place-43",
+      "name": "Everglades National Park",
+      "city": "Miami, FL",
+      "category": "environmental",
+      "lat": 25.3947627,
+      "lng": -80.5812405,
+      "address": "Everglades National Park, Main Park Road, Miami-Dade County, Florida, United States"
+    },
+    {
+      "_id": "archive-place-44",
+      "name": "Fairchild Tropical Botanic Garden",
+      "city": "Miami, FL",
+      "category": "environmental",
+      "lat": 25.6785055,
+      "lng": -80.2743359,
+      "address": "Fairchild Tropical Botanic Garden, 10901, Old Cutler Road, Coral Gables, Miami-Dade County, Florida, 33156, United States"
+    },
+    {
+      "_id": "archive-place-45",
+      "name": "Plant Miami",
+      "city": "Miami, FL",
+      "category": "vendors",
+      "lat": 25.7484994,
+      "lng": -80.1528144,
+      "address": "Central District Wastewater Treatment Plant, Miami, Miami-Dade County, Florida, United States"
+    },
+    {
+      "_id": "archive-place-46",
+      "name": "Love Life Cafe",
+      "city": "Miami, FL",
+      "category": "vendors",
+      "lat": 25.8015523,
+      "lng": -80.2033595,
+      "address": "Love Life Café, Northwest 5th Avenue, Wynwood, Miami, Miami-Dade County, Florida, 33127, United States"
+    },
+    {
+      "_id": "archive-place-47",
+      "name": "The Kampong",
+      "city": "Miami, FL",
+      "category": "venues",
+      "lat": 25.7155755,
+      "lng": -80.2512411,
+      "address": "The Kampong, 4013, Sunrise Harbor, Miami, Miami-Dade County, Florida, 33133, United States"
+    },
+    {
+      "_id": "archive-place-48",
+      "name": "University of Miami",
+      "city": "Miami, FL",
+      "category": "venues",
+      "lat": 25.7172725,
+      "lng": -80.2787069,
+      "address": "University of Miami, Campo Sano Court, Florida Pioneer Village, Coral Gables, Miami-Dade County, Florida, 33124, United States"
+    },
+    {
+      "_id": "archive-place-49",
+      "name": "Miami Beach Boardwalk",
+      "city": "Miami, FL",
+      "category": "wellness",
+      "lat": 25.834361,
+      "lng": -80.1197303,
+      "address": "Miami Beach Boardwalk, Atlantic Heights, Miami Beach, Miami-Dade County, Florida, 33140, United States"
+    },
+    {
+      "_id": "archive-place-50",
+      "name": "Treehouse Hotel Miami",
+      "city": "Miami, FL",
+      "category": "accommodation",
+      "lat": 25.8408347,
+      "lng": -80.1846022,
+      "address": "Treehouse Studio Hotel, 7126, Biscayne Boulevard, Little River, Miami, Miami-Dade County, Florida, 33138, United States"
+    },
+    {
+      "_id": "archive-place-51",
+      "name": "Freehand Miami",
+      "city": "Miami, FL",
+      "category": "accommodation",
+      "lat": 25.8045422,
+      "lng": -80.1263489,
+      "address": "Freehand Miami, 2727, Indian Creek Drive, Miami Beach, Miami-Dade County, Florida, 33140, United States"
+    },
+    {
+      "_id": "archive-place-52",
+      "name": "Golden Gate Park",
+      "city": "San Francisco, CA",
+      "category": "environmental",
+      "lat": 37.7693681,
+      "lng": -122.4821837,
+      "address": "Golden Gate Park, San Francisco, California, United States"
+    },
+    {
+      "_id": "archive-place-54",
+      "name": "Alemany Farm",
+      "city": "San Francisco, CA",
+      "category": "environmental",
+      "lat": 37.7331059,
+      "lng": -122.4197222,
+      "address": "Alemany Farm, 700, Alemany Boulevard, St. Mary's Park, Portola, San Francisco, California, 94110, United States"
+    },
+    {
+      "_id": "archive-place-57",
+      "name": "Rainbow Grocery",
+      "city": "San Francisco, CA",
+      "category": "vendors",
+      "lat": 37.7691367,
+      "lng": -122.4150751,
+      "address": "Rainbow Grocery Coop, 1745, Folsom Street, Mission, San Francisco, California, 94103, United States"
+    },
+    {
+      "_id": "archive-place-58",
+      "name": "Exploratorium",
+      "city": "San Francisco, CA",
+      "category": "venues",
+      "lat": 37.8008982,
+      "lng": -122.3985255,
+      "address": "Exploratorium, The Embarcadero, Telegraph Hill, Financial District, San Francisco, California, 94111, United States"
+    },
+    {
+      "_id": "archive-place-60",
+      "name": "Bay Trail",
+      "city": "San Francisco, CA",
+      "category": "wellness",
+      "lat": 37.7235789,
+      "lng": -122.3831672,
+      "address": "Bay Trail, Bayview District, San Francisco, California, 94188, United States"
+    },
+    {
+      "_id": "archive-place-61",
+      "name": "Green Tortoise Hostel",
+      "city": "San Francisco, CA",
+      "category": "accommodation",
+      "lat": 37.7982715,
+      "lng": -122.4053066,
+      "address": "Green Tortoise Hostel, 494, Broadway, Telegraph Hill, North Beach, San Francisco, California, 94133, United States"
+    },
+    {
+      "_id": "archive-place-62",
+      "name": "Hotel Kabuki",
+      "city": "San Francisco, CA",
+      "category": "accommodation",
+      "lat": 37.7853863,
+      "lng": -122.4286236,
+      "address": "Hotel Kabuki, 1625, Post Street, Japantown, Western Addition, San Francisco, California, 94115, United States"
+    },
+    {
+      "_id": "archive-place-63",
+      "name": "Griffith Park",
+      "city": "Los Angeles, CA",
+      "category": "environmental",
+      "lat": 34.1344267,
+      "lng": -118.3050915,
+      "address": "Griffith Park, Los Angeles, Los Angeles County, California, United States"
+    },
+    {
+      "_id": "archive-place-64",
+      "name": "LA Arboretum",
+      "city": "Los Angeles, CA",
+      "category": "environmental",
+      "lat": 34.143258,
+      "lng": -118.0526876,
+      "address": "Los Angeles County Arboretum, 301, Arcadia, Los Angeles County, California, 91007, United States"
+    },
+    {
+      "_id": "archive-place-66",
+      "name": "Cafe Gratitude",
+      "city": "Los Angeles, CA",
+      "category": "vendors",
+      "lat": 34.0826957,
+      "lng": -118.3240362,
+      "address": "Cafe Gratitude, 639, North Larchmont Boulevard, Hollywood, Los Angeles, Los Angeles County, California, 90038, United States"
+    },
+    {
+      "_id": "archive-place-67",
+      "name": "Rahel Ethiopian Vegan Cuisine",
+      "city": "Los Angeles, CA",
+      "category": "vendors",
+      "lat": 34.056827,
+      "lng": -118.3646359,
+      "address": "Rahel Ethiopian Vegan Cuisine, 1047, South Fairfax Avenue, Little Ethiopia, Mid-City, Los Angeles, Los Angeles County, California, 90019, United States"
+    },
+    {
+      "_id": "archive-place-68",
+      "name": "Erewhon Market",
+      "city": "Los Angeles, CA",
+      "category": "vendors",
+      "lat": 34.0759295,
+      "lng": -118.3565176,
+      "address": "Erewhon Market, 7660, Beverly Boulevard, Fairfax, Los Angeles, Los Angeles County, California, 90036, United States"
+    },
+    {
+      "_id": "archive-place-69",
+      "name": "Getty Center",
+      "city": "Los Angeles, CA",
+      "category": "venues",
+      "lat": 34.0770168,
+      "lng": -118.47401,
+      "address": "The J. Paul Getty Museum, Beverly Park Drive, Los Angeles, Los Angeles County, California, 90049, United States"
+    },
+    {
+      "_id": "archive-place-70",
+      "name": "UCLA",
+      "city": "Los Angeles, CA",
+      "category": "venues",
+      "lat": 34.0708777,
+      "lng": -118.4468503,
+      "address": "University of California, Los Angeles, Weyburn Avenue, Westwood Village, Westwood, Los Angeles, Los Angeles County, California, 90024, United States"
+    },
+    {
+      "_id": "archive-place-73",
+      "name": "Hotel Figueroa",
+      "city": "Los Angeles, CA",
+      "category": "accommodation",
+      "lat": 34.0455421,
+      "lng": -118.2640709,
+      "address": "Hotel Figueroa, Unbound Collection by Hyatt, 939, South Figueroa Street, Financial District, Downtown, Los Angeles, Los Angeles County, California, 90015, United States"
+    }
+  ],
+  "unresolvedAttractions": [
+    {
+      "name": "La Panthère Verte",
+      "city": "Montreal, QC",
+      "category": "vendors"
+    },
+    {
+      "name": "Evergreen Brick Works",
+      "city": "Toronto, ON",
+      "category": "environmental"
+    },
+    {
+      "name": "Don Valley Trails",
+      "city": "Toronto, ON",
+      "category": "wellness"
+    },
+    {
+      "name": "Planet Traveler Hostel",
+      "city": "Toronto, ON",
+      "category": "accommodation"
+    },
+    {
+      "name": "Central Park",
+      "city": "New York, NY",
+      "category": "environmental"
+    },
+    {
+      "name": "Garfield Park Conservatory",
+      "city": "Chicago, IL",
+      "category": "environmental"
+    },
+    {
+      "name": "SF Botanical Garden",
+      "city": "San Francisco, CA",
+      "category": "environmental"
+    },
+    {
+      "name": "Gracias Madre",
+      "city": "San Francisco, CA",
+      "category": "vendors"
+    },
+    {
+      "name": "Ananda Fuara",
+      "city": "San Francisco, CA",
+      "category": "vendors"
+    },
+    {
+      "name": "SF Public Library",
+      "city": "San Francisco, CA",
+      "category": "venues"
+    },
+    {
+      "name": "TreePeople",
+      "city": "Los Angeles, CA",
+      "category": "environmental"
+    },
+    {
+      "name": "LA River Greenway",
+      "city": "Los Angeles, CA",
+      "category": "wellness"
+    },
+    {
+      "name": "The Bungalow Hostel",
+      "city": "Los Angeles, CA",
+      "category": "accommodation"
+    }
+  ]
+}

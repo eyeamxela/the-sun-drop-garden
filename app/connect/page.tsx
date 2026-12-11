@@ -14,7 +14,9 @@ import {
 } from "@/components/ui/field";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
+import { ViewOnlyNotice } from "@/components/view-only-notice";
 import { api } from "@/convex/_generated/api";
+import { VIEW_ONLY } from "@/lib/view-only";
 
 const INQUIRY_TYPES = [
   "Artists & Collaboration",
@@ -37,6 +39,14 @@ const inquiryTypesSchema = z
   .min(1, "Please select at least one inquiry type");
 
 export default function ConnectPage() {
+  return VIEW_ONLY ? (
+    <ViewOnlyNotice title="Connect" />
+  ) : (
+    <ConnectedConnectPage />
+  );
+}
+
+function ConnectedConnectPage() {
   const addEmailSubscription = useMutation(api.forms.addEmailSubscription);
   const addInquiry = useMutation(api.forms.addInquiry);
 

@@ -153,7 +153,7 @@ export const tourMapStyle: StyleSpecification = {
       filter: ["==", "class", "suburb"],
       layout: {
         "text-field": "{name}",
-        "text-font": ["Open Sans Regular"],
+        "text-font": ["Noto Sans Regular"],
         "text-size": 10,
       },
       paint: {
@@ -171,7 +171,7 @@ export const tourMapStyle: StyleSpecification = {
       filter: ["in", "class", "city", "town"],
       layout: {
         "text-field": "{name}",
-        "text-font": ["Open Sans Regular"],
+        "text-font": ["Noto Sans Regular"],
         "text-size": ["interpolate", ["linear"], ["zoom"], 3, 8, 10, 14],
       },
       paint: {
@@ -189,7 +189,7 @@ export const tourMapStyle: StyleSpecification = {
       filter: ["==", "class", "state"],
       layout: {
         "text-field": "{name}",
-        "text-font": ["Open Sans Regular"],
+        "text-font": ["Noto Sans Regular"],
         "text-size": 11,
         "text-transform": "uppercase",
         "text-letter-spacing": 0.1,
@@ -210,7 +210,7 @@ export const tourMapStyle: StyleSpecification = {
       filter: ["==", "class", "country"],
       layout: {
         "text-field": "{name}",
-        "text-font": ["Open Sans Regular"],
+        "text-font": ["Noto Sans Regular"],
         "text-size": ["interpolate", ["linear"], ["zoom"], 2, 10, 6, 14],
         "text-transform": "uppercase",
         "text-letter-spacing": 0.15,
